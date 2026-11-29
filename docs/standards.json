@@ -120,6 +120,7 @@
       "nonMemberAccess": "https://resources.mismo.org/work-products/comment/WR2026_01/",
       "nonMemberLicense": "Proposed (open for comment)",
       "summary": "Version 3.6.4 contains changes that are compatible with the previous Version 3.6.0, 3.6.1, 3.6.2 & 3.6.3 releases. All changes were additive in nature; therefore, it is expected that existing technical solutions require no change.",
+      "memberUrl": "https://www.mismo.org/viewdocument/mismo-version-3-6-4-reference-model",
       "licence": "Minor Reference Model Release v3.6.4"
     }
   ],
