@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "libraryUrl": "https://collaborate.mismo.org/mismolibraries",
   "recent": [
     {
@@ -113,7 +113,7 @@
       "id": "WR2026_01",
       "name": "Minor Reference Model Release v3.6.4",
       "opens": "2026-11-25",
-      "closes": "2026-12-25",
+      "closes": "2027-01-04",
       "wr": "WR2026_01",
       "workgroup": "Architecture Workgroup",
       "commentForm": "https://resources.mismo.org/forms/comment/?wr=WR2026_01",
