@@ -77,28 +77,6 @@
   ],
   "commentPeriods": [
     {
-      "id": "WR2025_21",
-      "name": "Loan Estimate Mapping",
-      "opens": "2026-11-03",
-      "closes": "2026-12-03",
-      "wr": "WR2025_21",
-      "workgroup": "Origination CoP",
-      "commentForm": "https://resources.mismo.org/forms/comment/?wr=WR2025_21",
-      "nonMemberAccess": "",
-      "nonMemberLicense": "Proposed (open for comment)"
-    },
-    {
-      "id": "WR2025_22_02",
-      "name": "Title and Closing Dataset Specifications",
-      "opens": "2026-11-03",
-      "closes": "2026-12-03",
-      "wr": "WR2025_22",
-      "workgroup": "Title and Closing Docs to Data DWG",
-      "commentForm": "https://resources.mismo.org/forms/comment/?wr=WR2025_22",
-      "nonMemberAccess": "",
-      "nonMemberLicense": "Proposed (open for comment)"
-    },
-    {
       "id": "WR2026_01",
       "name": "Minor Reference Model Release v3.6.4",
       "opens": "2026-11-25",
