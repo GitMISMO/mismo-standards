@@ -3,6 +3,12 @@
   "libraryUrl": "https://collaborate.mismo.org/mismolibraries",
   "recent": [
     {
+      "id": "WR2024_19",
+      "name": "eHELOC Adoption Support",
+      "published": "2026-12-07",
+      "url": "https://www.mismo.org/viewdocument/eheloc-faq"
+    },
+    {
       "id": "WR2025_03",
       "name": "MI Estimated Rate Quote JSON API Annual Maintenance",
       "published": "2026-12-01",
@@ -67,12 +73,6 @@
       "name": "BPM + Reference Model Toolkit",
       "published": "2026-05-06",
       "url": "https://www.mismo.org/viewdocument/bpm-reference-model-toolkit"
-    },
-    {
-      "id": "WR2023_20_02",
-      "name": "VA Form 26-1820 - Report and Certification of Loan Disbursement",
-      "published": "2026-03-26",
-      "url": "https://www.mismo.org/viewdocument/va-form-26-1820-report-and-certifi"
     }
   ],
   "commentPeriods": [
