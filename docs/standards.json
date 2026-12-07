@@ -120,6 +120,21 @@
       "memberUrl": "https://www.mismo.org/viewdocument/business-glossary-maintenance",
       "licence": "Business Glossary Maintenance 2026.02",
       "fileName": "business-glossary-release-12-02-26-comment-2026-02.xlsx"
+    },
+    {
+      "id": "WR2026_11",
+      "name": "Title and Closing Dataset Specifications",
+      "opens": "2026-12-07",
+      "closes": "2027-01-06",
+      "wr": "WR2026_11",
+      "workgroup": "Title and Closing Docs to Data DWG",
+      "commentForm": "https://resources.mismo.org/forms/comment/?wr=WR2026_11",
+      "nonMemberAccess": "https://resources.mismo.org/work-products/comment/title-and-closing-dataset-specifications/alta-settlement-statement-dataset-v1-1-errata-12-02-26-comment.xlsx",
+      "nonMemberLicense": "Proposed (open for comment)",
+      "summary": "Updates include correction of several xPath errors (mostly related to extensions) and display label text fields. Added conditionality details that were missing on Conditionally Required data elements, added column for MISMO Unique IDs, and correction of other typos / errata. Posted for a 30-day public comment period.",
+      "memberUrl": "https://www.mismo.org/viewdocument/title-and-closing-dataset-specifications",
+      "licence": "Title and Closing Dataset Specifications",
+      "fileName": "alta-settlement-statement-dataset-v1-1-errata-12-02-26-comment.xlsx"
     }
   ],
   "source": "MISMO Manufacturing System"
