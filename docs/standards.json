@@ -9,6 +9,18 @@
       "url": "https://www.mismo.org/viewdocument/eheloc-faq"
     },
     {
+      "id": "WR2024_22",
+      "name": "Version 3 XML General Implementation Guide",
+      "published": "2026-12-07",
+      "url": "https://www.mismo.org/viewdocument/xml-general-implementation-guide"
+    },
+    {
+      "id": "WR2025_05",
+      "name": "Commercial eNotes Data Glossary",
+      "published": "2026-12-07",
+      "url": "https://www.mismo.org/viewdocument/commercial-enotes-data-glossary-1"
+    },
+    {
       "id": "WR2025_03",
       "name": "MI Estimated Rate Quote JSON API Annual Maintenance",
       "published": "2026-12-01",
@@ -61,18 +73,6 @@
       "name": "MISMO Version 3.6.3 Reference Model",
       "published": "2026-06-04",
       "url": "https://www.mismo.org/viewdocument/mismo-version-3-6-3-reference-model"
-    },
-    {
-      "id": "WR2023_33_03",
-      "name": "MISMO Fee Modernization",
-      "published": "2026-05-28",
-      "url": "https://www.mismo.org/viewdocument/fee-modernization-white-paper"
-    },
-    {
-      "id": "WR2023_05_A",
-      "name": "BPM + Reference Model Toolkit",
-      "published": "2026-05-06",
-      "url": "https://www.mismo.org/viewdocument/bpm-reference-model-toolkit"
     }
   ],
   "commentPeriods": [
