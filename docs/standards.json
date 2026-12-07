@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "libraryUrl": "https://collaborate.mismo.org/mismolibraries",
   "recent": [
     {
@@ -90,6 +90,21 @@
       "memberUrl": "https://www.mismo.org/viewdocument/mismo-version-3-6-4-reference-model",
       "licence": "Minor Reference Model Release v3.6.4",
       "fileName": "wr2026-01-minor-reference-model-release-v3-6-4-comment-period.zip"
+    },
+    {
+      "id": "WR2026_10",
+      "name": "Business Glossary Maintenance 2026.02",
+      "opens": "2026-12-07",
+      "closes": "2027-01-06",
+      "wr": "WR2026_10",
+      "workgroup": "Business Glossary CoP",
+      "commentForm": "https://resources.mismo.org/forms/comment/?wr=WR2026_10",
+      "nonMemberAccess": "https://resources.mismo.org/work-products/comment/business-glossary-maintenance-2026-02/business-glossary-release-12-02-26-comment-2026-02.xlsx",
+      "nonMemberLicense": "Proposed (open for comment)",
+      "summary": "This represents the 2nd bi-annual maintenance update for 2026 to the MISMO Business Glossary, prepared by the Business Glossary CoP for mortgage industry stakeholders. It is open for a 30-day public comment period.",
+      "memberUrl": "https://www.mismo.org/viewdocument/business-glossary-maintenance",
+      "licence": "Business Glossary Maintenance 2026.02",
+      "fileName": "business-glossary-release-12-02-26-comment-2026-02.xlsx"
     }
   ],
   "source": "MISMO Manufacturing System"
