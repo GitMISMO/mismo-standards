@@ -92,6 +92,21 @@
       "fileName": "wr2026-01-minor-reference-model-release-v3-6-4-comment-period.zip"
     },
     {
+      "id": "WR2025_23",
+      "name": "Artificial Intelligence (AI) Glossary Update",
+      "opens": "2026-12-07",
+      "closes": "2027-01-06",
+      "wr": "WR2025_23",
+      "workgroup": "Artificial Intelligence (AI) CoP",
+      "commentForm": "https://resources.mismo.org/forms/comment/?wr=WR2025_23",
+      "nonMemberAccess": "https://resources.mismo.org/work-products/comment/WR2025_23/aiglossaryv2-20261125-vcp.docx",
+      "nonMemberLicense": "Proposed (open for comment)",
+      "summary": "The MISMO Artificial Intelligence (AI) Glossary Version 2.0 expands the collection of terms and definitions to reflect emerging AI technologies, governance, and risk management practices. It promotes a common understanding of AI terminology and supports responsible AI adoption across the mortgage industry.",
+      "memberUrl": "https://www.mismo.org/viewdocument/artificial-intelligence-ai-glossary-update",
+      "licence": "Artificial Intelligence (AI) Glossary Update",
+      "fileName": "aiglossaryv2-20261125-vcp.docx"
+    },
+    {
       "id": "WR2026_10",
       "name": "Business Glossary Maintenance 2026.02",
       "opens": "2026-12-07",
